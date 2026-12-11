@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DocuTide is a private, browser-based PDF toolkit for merging, extracting, rotating, watermarking, numbering, signing and converting documents.">
+<meta name="theme-color" content="#101a2b"><title>DocuTide — PDF Toolkit</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/styles.css">
+<script defer src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script defer src="assets/app.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home" aria-label="DocuTide home"><span class="brand-mark">D</span><span>docu<span class="mint">tide</span><small>PDF TOOLKIT</small></span></a><nav><a href="#tools">Tools</a><a href="#privacy">Privacy</a><a href="#help">Help</a></nav><span class="local-pill"><i></i> Runs in your browser</span></header>
+<main id="home">
+<section class="hero"><div class="eyebrow">A calmer way to work with PDFs</div><h1>Your documents.<br><span>Under your control.</span></h1><p>Everyday PDF tools in one clean workspace. Files are processed locally in your browser — no account, upload or subscription required.</p><a class="primary" href="#tools">Open PDF workspace <b>↗</b></a><div class="hero-meta"><span>✓ No account</span><span>✓ No forced upload</span><span>✓ Desktop & mobile</span></div></section>
+<section class="workspace" id="tools"><div class="section-head"><div><div class="eyebrow">WORKSPACE</div><h2>Choose a tool</h2></div><div class="engine" id="engineStatus">Checking PDF engine…</div></div>
+<div class="tool-grid">
+<button class="tool-card active" data-tool="merge"><span class="tool-icon">＋</span><strong>Merge PDFs</strong><small>Combine multiple files</small></button>
+<button class="tool-card" data-tool="extract"><span class="tool-icon">▤</span><strong>Extract pages</strong><small>Keep selected pages</small></button>
+<button class="tool-card" data-tool="rotate"><span class="tool-icon">↻</span><strong>Rotate pages</strong><small>Fix page orientation</small></button>
+<button class="tool-card" data-tool="watermark"><span class="tool-icon">◈</span><strong>Watermark</strong><small>Add a text watermark</small></button>
+<button class="tool-card" data-tool="number"><span class="tool-icon">№</span><strong>Page numbers</strong><small>Number every page</small></button>
+<button class="tool-card" data-tool="images"><span class="tool-icon">▧</span><strong>Images to PDF</strong><small>Convert JPG and PNG</small></button>
+<button class="tool-card" data-tool="sign"><span class="tool-icon">✎</span><strong>Sign PDF</strong><small>Draw a visual signature</small></button>
+<button class="tool-card" data-tool="text"><span class="tool-icon">T</span><strong>Add text</strong><small>Place text on pages</small></button>
+</div>
+<div class="editor"><div class="editor-head"><div><div class="eyebrow" id="toolKicker">COMBINE DOCUMENTS</div><h3 id="toolTitle">Merge PDFs</h3><p id="toolDesc">Select two or more PDF files. They will be combined in the order shown.</p></div><span class="step">01 <span>/</span> 02</span></div>
+<div class="dropzone" id="dropzone"><input id="fileInput" type="file" accept="application/pdf,image/jpeg,image/png" multiple hidden><div class="upload-icon">↑</div><strong>Drop your files here</strong><span>or <button class="text-button" id="browseBtn">browse files</button></span><small>PDF, JPG or PNG · Files stay on this device</small></div>
+<div id="fileList" class="file-list" aria-live="polite"></div><div id="options" class="options"></div>
+<div class="actions"><button class="secondary" id="clearBtn">Clear files</button><button class="primary" id="processBtn" disabled>Process and download <b>→</b></button></div><div id="status" class="status" role="status" aria-live="polite"></div>
+</div></section>
+<section class="privacy" id="privacy"><div class="privacy-icon">⌑</div><div><div class="eyebrow">YOUR PRIVACY MATTERS</div><h2>Files stay in your browser.</h2><p>DocuTide uses client-side PDF processing. Your selected documents are not sent to a DocuTide server. The PDF engine is loaded from a public CDN when the app opens. The CDN receives a normal browser request (including your IP address); your selected documents are not sent to it. Once loaded, document processing happens on your device.</p></div></section>
+<section class="help" id="help"><div class="eyebrow">NEED A HAND?</div><h2>Simple by design.</h2><div class="help-grid"><div><strong>1. Choose a tool</strong><p>Select one of the eight tools above.</p></div><div><strong>2. Add your files</strong><p>Browse or drag files into the workspace.</p></div><div><strong>3. Download the result</strong><p>Your new PDF is generated in your browser.</p></div></div><p class="fine">DocuTide is a document utility, not a certified electronic-signature service. The signature tool adds a visual mark only.</p></section>
+</main><footer><a class="brand mini" href="#home"><span class="brand-mark">D</span><span>docu<span class="mint">tide</span></span></a><span>© <span id="year"></span> DocuTide · PDF Toolkit</span><a href="docs/index.html">Documentation</a></footer>
+</body></html>
